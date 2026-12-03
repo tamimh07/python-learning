@@ -3,3 +3,4 @@ __pycache__/
 .vscode/
 .env
 data/raw/
+week02/water_report.txt
