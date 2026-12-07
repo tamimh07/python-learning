@@ -35,5 +35,5 @@ print(8-3*2)
 print((8-3)*2)
 
 #Task 4
-print(10/0)
+#print(10/0)
 
