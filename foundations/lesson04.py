@@ -60,5 +60,3 @@ print (city.lower() == 'dhaka')
 # fixing
 
 print ( ph == 7.4)
-
-
